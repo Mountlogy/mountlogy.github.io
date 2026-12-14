@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mountable – TV Mounting Service in the GTA</title>
+<meta name="claude:search" content="Marketing site for Mountable, a TV mounting and installation company serving the Greater Toronto Area since 2009. Visitors read about the service, see how booking works, and call, text or email to get a quote. Bold navy and amber design, similar to a local home-services landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Fast, reliable and professional TV mounting across the GTA since 2009.">
+<style>
+:root{--bg:#f7f5f0;--surface:#fff;--ink:#14213d;--muted:#5b6478;--accent:#f4a300;--accent-ink:#14213d;--dark:#14213d;--dark-ink:#fff;--line:#e3dfd5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--surface:#18213a;--ink:#f2f0ea;--muted:#a3abc0;--accent:#f4a300;--dark:#0a0f1d;--line:#27314d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--surface:#18213a;--ink:#f2f0ea;--muted:#a3abc0;--dark:#0a0f1d;--line:#27314d;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{display:inline-block;width:26px;height:18px;border:3px solid var(--accent);border-radius:3px;position:relative}
+.logo i::after{content:"";position:absolute;left:50%;bottom:-8px;width:10px;height:3px;background:var(--accent);transform:translateX(-50%)}
+nav a{text-decoration:none;font-size:.95rem;margin-left:22px;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.hero{padding:72px 0 56px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.badge{display:inline-block;background:var(--surface);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:18px}
+h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.05;letter-spacing:-.03em;margin:0 0 18px}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:34em;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tv{background:var(--dark);border-radius:18px;aspect-ratio:16/10;border:10px solid #2b3556;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:0 24px 50px rgba(20,33,61,.25)}
+.tv span{color:#fff;font-weight:800;font-size:1.6rem;letter-spacing:-.02em}
+.tv span b{color:var(--accent)}
+.tv::after{content:"";position:absolute;bottom:-30px;left:50%;width:34%;height:8px;background:var(--accent);border-radius:4px;transform:translateX(-50%)}
+.strip{background:var(--dark);color:#fff;padding:22px 0}
+.strip .wrap{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;text-align:center}
+.strip strong{display:block;font-size:1.5rem;color:var(--accent)}
+.strip small{opacity:.8}
+section{padding:72px 0}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.02em;margin:0 0 12px}
+.sub{color:var(--muted);max-width:40em;margin:0 0 36px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{margin:0 0 8px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.ico{width:42px;height:42px;border-radius:12px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+.book{background:var(--dark);color:#fff;border-radius:24px;padding:48px 36px}
+.book h2{color:#fff}
+.book .sub{color:#c6cce0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin:0 0 32px;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;background:rgba(255,255,255,.07);border-radius:14px;padding:20px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:800;margin-bottom:10px}
+.steps b{display:block;margin-bottom:4px}
+.steps span{color:#c6cce0;font-size:.95rem}
+.note{margin-top:20px;color:#c6cce0}
+.note a{color:var(--accent);font-weight:700}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.contact .card a{font-weight:700;text-decoration:none;word-break:break-all}
+.label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:6px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.tv{max-width:420px}nav a:not(.btn){display:none}.book{padding:34px 22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><i></i>Mountable</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary" href="#book" style="padding:9px 18px;margin-left:22px;color:var(--accent-ink)">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">Servicing all of the GTA since 2009</span>
+        <h1>TV mounting, <em>done right</em> the first time.</h1>
+        <p class="lead">Fast, reliable and professional TV installation tailored to your needs. Fair pricing and a workmanship guarantee you can count on.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#book">Book Now</a>
+          <a class="btn btn-ghost" href="tel:+16475057698">Call 647-505-7698</a>
+        </div>
+      </div>
+      <div class="tv" aria-hidden="true"><span>Mount<b>able</b></span></div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="wrap">
+      <div><strong>2009</strong><small>Serving the GTA since</small></div>
+      <div><strong>No card</strong><small>required to book</small></div>
+      <div><strong>Guaranteed</strong><small>workmanship</small></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>TV installation services</h2>
+      <p class="sub">Everything you need to get your TV on the wall safely, level and looking great.</p>
+      <div class="cards">
+        <div class="card"><div class="ico">1</div><h3>Wall mounting</h3><p>Secure mounting on drywall, brick, concrete or stud walls, with the right bracket for your TV.</p></div>
+        <div class="card"><div class="ico">2</div><h3>Clean cable management</h3><p>Tidy, concealed wiring so there are no cables dangling below your screen.</p></div>
+        <div class="card"><div class="ico">3</div><h3>Setup and levelling</h3><p>Perfect height and angle, with devices connected and your TV ready to watch.</p></div>
+        <div class="card"><div class="ico">4</div><h3>All sizes</h3><p>From compact screens to large-format displays, we handle them with care.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" style="padding-top:0">
+    <div class="wrap">
+      <div class="book" id="how">
+        <h2>Carefree booking</h2>
+        <p class="sub">Hassle-free booking in a few easy steps. No credit card is required to book your installation order. If you change your mind, just let us know.</p>
+        <ol class="steps">
+          <li><b>Tell us about your TV</b><span>Share the size and where you’d like it mounted.</span></li>
+          <li><b>Pick your time</b><span>We’ll confirm a day and window that suits you.</span></li>
+          <li><b>We mount it</b><span>Our installer arrives, mounts and tidies up.</span></li>
+        </ol>
+        <div class="cta">
+          <a class="btn btn-primary" href="sms:+16475057698?&body=Hi%20Mountable%2C%20I%27d%20like%20a%20TV%20mounting%20quote.%20TV%20size%3A%20">Text to Book</a>
+          <a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="tel:+16475057698">Call to Book</a>
+        </div>
+        <p class="note">Questions? <a href="tel:+16475057698">Call</a> or <a href="sms:+16475057698">text</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <h2>Contact us</h2>
+      <p class="sub">Servicing all of the G.T.A. since 2009.</p>
+      <div class="contact">
+        <div class="card"><div class="label">Location</div>Servicing All Of G.T.A Since 2009</div>
+        <div class="card"><div class="label">Phone</div><a href="tel:+16475057698">647-505-7698</a></div>
+        <div class="card"><div class="label">Email</div><a href="mailto:info@xpertpro.ca">INFO@XPERTPRO.CA</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 All Rights Reserved by MOUNTABLE</span>
+    <span>TV Mounting · Greater Toronto Area</span>
+  </div>
+</footer>
+</body>
+</html>
